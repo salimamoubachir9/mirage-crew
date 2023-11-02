@@ -4,3 +4,4 @@
 - 2023-11-01: add .env.example
 - 2023-11-02: fix royalty calculation
 - 2023-11-02: improve error handling in deploy script
+- 2023-11-02: refactor contract for gas efficiency
