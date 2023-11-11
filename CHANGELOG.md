@@ -5,3 +5,4 @@
 - 2023-11-02: fix royalty calculation
 - 2023-11-02: improve error handling in deploy script
 - 2023-11-02: refactor contract for gas efficiency
+- 2023-11-11: add whitelist merkle verification
