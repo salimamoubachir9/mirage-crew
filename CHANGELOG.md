@@ -8,3 +8,4 @@
 - 2023-11-11: add whitelist merkle verification
 - 2023-11-11: fix nonce handling in mint
 - 2023-11-13: document deployment steps
+- 2023-11-13: update contract compiler
