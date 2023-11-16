@@ -11,3 +11,4 @@
 - 2023-11-13: update contract compiler
 - 2023-11-15: fix nonce handling in mint
 - 2023-11-16: bump dependency versions
+- 2023-11-16: bump dependency versions
